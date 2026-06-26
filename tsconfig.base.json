@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "allowJs": false,
+    "checkJs": false,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@devunity/auth": ["packages/auth/src/index.ts"],
+      "@devunity/config": ["packages/config/src/index.ts"],
+      "@devunity/database": ["packages/database/src/index.ts"],
+      "@devunity/types": ["packages/types/src/index.ts"],
+      "@devunity/ui": ["packages/ui/src/index.ts"],
+      "@devunity/utils": ["packages/utils/src/index.ts"]
+    }
+  }
+}
